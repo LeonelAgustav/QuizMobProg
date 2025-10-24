@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69854803791",
+    "project_id": "quizmobprog",
+    "storage_bucket": "quizmobprog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69854803791:android:b7fe00c2d1d4d87c38373a",
+        "android_client_info": {
+          "package_name": "com.example.quizmobprog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDePUwxfccgiv2KhZEfMF08WtQjvR8LkYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
